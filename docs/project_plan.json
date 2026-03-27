@@ -1,0 +1,54 @@
+{
+  "project": "Automated News Curator",
+  "phases": [
+    {
+      "name": "Phase 1: Backend Core",
+      "status": "completed",
+      "priority": "P0",
+      "tasks": [
+        "Setup Node.js & Express",
+        "Setup SQLite schemas",
+        "Implement CRUD API for keywords and sources"
+      ]
+    },
+    {
+      "name": "Phase 2: Scraper Engine",
+      "status": "completed",
+      "priority": "P0",
+      "tasks": [
+        "Implement Cheerio + Axios HTTP fetchs",
+        "Filter against keywords",
+        "Store distinct articles"
+      ]
+    },
+    {
+      "name": "Phase 3: Scheduler & Settings",
+      "status": "completed",
+      "priority": "P1",
+      "tasks": [
+        "Implement node-cron intervals",
+        "API hook for manual trigger execution"
+      ]
+    },
+    {
+      "name": "Phase 4: Frontend Application",
+      "status": "completed",
+      "priority": "P1",
+      "tasks": [
+        "Setup React (Vite)",
+        "Build Routing & UI Components",
+        "Consume API from backend"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "issue": "Website HTML Structure Change",
+      "mitigation": "Make cheerio logic generic for common tags, expect manual updates"
+    },
+    {
+      "issue": "Anti-scraping mechanisms",
+      "mitigation": "Add User-Agent headers, enforce reasonable cron delays"
+    }
+  ]
+}
