@@ -37,7 +37,8 @@
       "tasks": [
         "Setup React (Vite)",
         "Build Routing & UI Components",
-        "Consume API from backend"
+        "Consume API from backend",
+        "Implement Toast, Validation & Target Scan"
       ]
     }
   ],

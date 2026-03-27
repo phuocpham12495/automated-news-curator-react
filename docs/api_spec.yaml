@@ -1,8 +1,8 @@
 openapi: 3.0.0
 info:
   title: Automated News Curator API
-  version: 1.0.0
-  description: API for managing keywords, news sources, retrieved articles, and scan settings.
+  version: 1.1.0
+  description: API for managing keywords, news sources, retrieved articles, and scan settings with Targeted constraints.
 paths:
   /api/keywords:
     get:
@@ -48,16 +48,34 @@ paths:
           in: query
           schema: { type: integer }
 
+  /api/articles/{id}:
+    delete:
+      summary: Xóa 1 bài báo đã lưu
+      
   /api/articles/summary/daily:
     get:
       summary: Lấy bài báo gộp nhóm theo ngày
 
   /api/scan/trigger:
     post:
-      summary: Kích hoạt quét bài báo thủ công
+      summary: Kích hoạt quét bài báo thủ công theo mảng source/keyword chỉ định (Targeted Scan)
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                sources:
+                  type: array
+                  items:
+                    type: integer
+                keywords:
+                  type: array
+                  items:
+                    type: integer
 
   /api/scan/schedule:
     get:
       summary: Xem lịch trình JSON ({ "type": "daily", "time": "08:00" })
     put:
-      summary: Cập nhật lịch trình quét tự động
+      summary: Cập nhật lịch trình quét tự động, có validate nguồn và từ khóa

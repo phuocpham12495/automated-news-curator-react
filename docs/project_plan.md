@@ -33,6 +33,9 @@ Dự án được phân rã thành các giai đoạn chính nhằm ưu tiên r�
 **Sprint 4: Hiển Thị Báo Cáo, Test & Deploy**
 - Các trang Articles List (Full) và Timeline Daily Summary (Dashboard).
 - Nút tính năng cấu hình Scheduler/Manual Trigger.
+- Bổ sung Validate chặt chẽ dữ liệu đầu vào (Source/Keyword cần chọn trước khi Scan).
+- Tích hợp Toast Notifications nâng cao UX.
+- Tính năng xóa tin đã lưu.
 - Testing, kiểm toán mã nguồn và bổ sung Docs CLAUDE.
 
 ## 3. Rủi ro & Giảm Thiểu

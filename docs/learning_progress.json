@@ -1,17 +1,17 @@
 {
   "project": "Automated News Curator",
-  "progress": 10,
+  "progress": 100,
   "learned_concepts": [
     "Khởi tạo cấu trúc dự án Frontend-Backend",
-    "Viết Markdown tài liệu theo chuẩn Role Play"
+    "Viết Markdown tài liệu theo chuẩn Role Play",
+    "Tích hợp Toast notification và hệ thống Error boundaries/Validation"
   ],
   "practiced_skills": [
     "Cấu trúc thư mục",
-    "API Design Documenting"
+    "API Design Documenting",
+    "Thao tác HTTP với axios/cheerio",
+    "Quản lý State và Validation Form"
   ],
   "gaps_identified": [],
-  "next_exercises": [
-    "Thiết lập Express Server hoàn chỉnh",
-    "Trải nghiệm dùng Cheerio query HTML"
-  ]
+  "next_exercises": []
 }
